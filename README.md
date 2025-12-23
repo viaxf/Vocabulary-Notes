@@ -16,7 +16,7 @@ We aim to respond to all inquiries within 24-48 hours.
 ---
 
 ## Privacy Policy / 隐私政策
-*()*
+*(https://viaxf.github.io/Vocabulary-Notes/)*
 
 We respect your privacy. Vocabulary Notes does not collect any personal data without your consent.
 我们尊重您的隐私。生词随手记不会在未经您同意的情况下收集任何个人数据。
